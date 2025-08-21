@@ -1,7 +1,6 @@
 # 👋 Hi, I'm Arsenii Malinovskii
 
-Recent graduate from Moscow Aviation Institute (Ballistics & Hydrodynamics)  
-Interested in Computer Vision, AI, numerical methods and engineering automation  
+Recent graduate from Moscow Aviation Institute (Bachelor of Science in Aerospace Engineering (specialization in Ballistics & Fluid Dynamics))  
 Currently based in Vietnam | Open to relocation or remote  
 Reach me at: derawer47@gmail.com
 
@@ -31,5 +30,4 @@ Reach me at: derawer47@gmail.com
 
 ---
 
-Currently looking for junior roles or internships in AI/ML/CV  
 Let’s connect!
