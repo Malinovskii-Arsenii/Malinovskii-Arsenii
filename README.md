@@ -24,6 +24,7 @@ Most of my recent work is for clients and under NDA, so the code is private. In 
 
 ## Public projects
 
+- [Docs MCP Server](https://github.com/Malinovskii-Arsenii/docs-mcp-server): lets Claude search Markdown docs and cite the exact file and line. RAG with measured search quality, tests, Docker and CI
 - [Oil Spill Detection](https://github.com/Malinovskii-Arsenii/oil-spill-detection-yolov8): satellite image analysis with a desktop GUI. YOLOv8, PyTorch, OpenCV, PyQt5
 - [Food Detection](https://github.com/Malinovskii-Arsenii/YOLOv11-Food-Detection): restaurant video detection, from dataset to deployment. YOLOv11
 - [Matrix Algebra Engine](https://github.com/Malinovskii-Arsenii/Matrix-Algebra-Engine-in-C-): matrix operations and inversion in C++
