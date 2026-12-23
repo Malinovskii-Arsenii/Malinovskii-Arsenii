@@ -1,33 +1,35 @@
-# 👋 Hi, I'm Arsenii Malinovskii
+# Hi, I'm Arsenii Malinovskii
 
-Recent graduate from Moscow Aviation Institute (Bachelor of Science in Aerospace Engineering (specialization in Ballistics & Fluid Dynamics))  
-Currently based in Vietnam | Open to relocation or remote  
-Reach me at: derawer47@gmail.com
+**AI Automation Engineer**: AI agents, RAG, LLM integrations and workflow automation in Python and n8n.
 
----
+Based in Montevideo, Uruguay (UTC-3). Open to remote roles.  
+Contact: gromaw56@gmail.com | [LinkedIn](https://www.linkedin.com/in/arsenii-malinovskii-00204b378/)
 
-## Projects
+## What I build
 
-- **Oil Spill Detection with YOLOv8**  
-  Computer Vision system with GUI for analyzing satellite images and detecting oil spills  
-  `Python | PyTorch | YOLOv8 | OpenCV | PyQt5`
+Most of my recent work is for clients and under NDA, so the code is private. In short:
 
-- **Matrix Algebra Engine in C++**  
-  Matrix operations with inversion, operator overloading, and interactive CLI  
-  `C++ | OOP | Gauss Elimination`
+- **LLM content pipelines** with LangGraph agents and RAG: 300+ articles and 150+ ad creatives a month in 5 languages
+- **LLM quality control** with Langfuse and evals on prompt changes: 35% less content rejected at review
+- **RAG support agents** with LangChain, LlamaIndex and pgvector: 70% of customer questions resolved without a human
+- **MCP servers and function calling** that connect Claude and OpenAI to client APIs and databases
+- **AI video pipeline** with FastAPI, FFmpeg and Whisper, from clip cutting to scheduled posting
+- **Self-hosted n8n** in queue mode with Docker, PostgreSQL, Redis and Traefik
 
-- **Numerical Integration Methods**  
-  Left, right, midpoint rectangles, trapezoidal and Simpson's rule  
-  `Python | Matplotlib | Calculus`
+86 automation projects delivered for clients in the US, Europe and LATAM.
 
-- **Witcher SQL Database**  
-  Relational DB based on The Witcher universe with normalized schema and constraints  
-  `SQL | Data Modeling | Foreign Keys`
+## Stack
 
-- **Roll Control System (TAU)**  
-  Classical control system modeling and compensator design  
-  `MATLAB | Frequency Analysis | Stability Margins`
+`Python` `FastAPI` `LangGraph` `LangChain` `LlamaIndex` `MCP` `n8n` `PostgreSQL` `pgvector` `Redis` `Docker` `Kubernetes` `AWS` `GitHub Actions` `Langfuse` `Playwright`
 
----
+## Public projects
 
-Let’s connect!
+- [Oil Spill Detection](https://github.com/Malinovskii-Arsenii/oil-spill-detection-yolov8): satellite image analysis with a desktop GUI. YOLOv8, PyTorch, OpenCV, PyQt5
+- [Food Detection](https://github.com/Malinovskii-Arsenii/YOLOv11-Food-Detection): restaurant video detection, from dataset to deployment. YOLOv11
+- [Matrix Algebra Engine](https://github.com/Malinovskii-Arsenii/Matrix-Algebra-Engine-in-C-): matrix operations and inversion in C++
+- [Numerical Integration](https://github.com/Malinovskii-Arsenii/Numerical-Integration-in-Python): classic integration methods in Python
+- [Witcher Database](https://github.com/Malinovskii-Arsenii/Witcher-Database-SQL-project-): normalized relational database in SQL
+
+## Background
+
+Bachelor's degree in Aerospace Engineering, Moscow Aviation Institute (2025).
